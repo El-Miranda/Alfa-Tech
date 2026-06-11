@@ -1,0 +1,423 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.limitarConteudo {
+    max-width: 100%;
+    width: 1024px;
+    margin: 0 auto;
+}
+
+/* =====================
+   TOPO / NAVBAR
+   ===================== */
+.fixed {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.secaoTopo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 0;
+}
+
+.logoTopo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logoTopo img,
+.logoRodape {
+    width: 60px;
+    height: auto;
+}
+
+.logoTopo div {
+    position: static;
+}
+
+.title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.2;
+}
+
+.logoParagrafo {
+    color: #2f86d6;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.linksTopo {
+    position: static;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.linksTopo a {
+    font-size: 15px;
+    padding: 6px 14px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #233032;
+    letter-spacing: 0.3px;
+    transition: color 0.2s;
+}
+
+.linksTopo a:hover {
+    color: #2f86d6;
+}
+
+/* =====================
+   SEÇÃO BANNER
+   ===================== */
+.secaoBanner {
+    background-color: #2f86d6;
+    margin-top: 92px; /* altura do topo fixo */
+}
+
+.containerBanner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 0;
+    gap: 40px;
+    position: static;
+}
+
+.containerTxtBanner {
+    max-width: 460px;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.containerTxtBanner > p:first-child {
+    font-size: 14px;
+    font-weight: 500;
+    opacity: 0.9;
+    margin-bottom: 16px;
+}
+
+.containerTxtBanner h2 {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.35;
+    margin-bottom: 18px;
+}
+
+.containerTxtBanner > p:last-child {
+    font-size: 15px;
+    line-height: 1.7;
+    opacity: 0.92;
+}
+
+.imagemBanner {
+    width: 46%;
+    max-width: 450px;
+    position: static !important;
+    flex-shrink: 0;
+}
+
+/* =====================
+   SEÇÃO PRIMEIRO ANÚNCIO
+   ===================== */
+.secaoAnuncio {
+    background-color: #233032;
+}
+
+.primeiroAnuncio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 36px 0;
+    position: static;
+}
+
+.primeiroAnuncio div {
+    max-width: 560px;
+}
+
+.primeiroAnuncio div h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #ffffff;
+}
+
+.primeiroAnuncio p {
+    font-size: 14px;
+    color: #ffffff;
+    opacity: 0.85;
+}
+
+.primeiroAnuncio a {
+    position: static;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 5px;
+    padding: 18px 28px;
+    text-decoration: none;
+    color: #fff;
+    background-color: #2f86d6;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.primeiroAnuncio a img {
+    position: static;
+    width: 20px;
+}
+
+/* =====================
+   SEÇÃO INFORMAÇÕES
+   ===================== */
+.secaoInformacoes {
+    background-color: #ffffff;
+    padding-bottom: 80px;
+}
+
+.secaoInformacoes h2 {
+    color: #000000;
+    font-size: 28px;
+    font-weight: 700;
+    width: auto;
+    max-width: 760px;
+    margin: 0 auto 60px;
+    padding-top: 80px;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.txtAzul {
+    color: #2f86d6;
+}
+
+.containerInformacoes {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    position: static;
+    height: auto;
+}
+
+.box1, .box2, .box3 {
+    flex: 1;
+    text-align: center;
+    position: static;
+    left: auto;
+    right: auto;
+    width: auto;
+}
+
+.containerInformacoes div img {
+    width: 90px;
+    margin-bottom: 16px;
+}
+
+.box1 h3, .box2 h3, .box3 h3 {
+    color: #000000;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.box1 p, .box2 p, .box3 p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =====================
+   SEÇÃO PLANOS / TABELA
+   ===================== */
+.containerTabela {
+    background-color: #f2f4f7;
+    padding: 80px 0 80px;
+}
+
+.containerTabela h2 {
+    color: #000000;
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 48px;
+    line-height: 1.4;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 4px 20px rgba(47, 134, 214, 1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tabela thead th {
+    padding: 28px 16px 16px;
+    border-right: 1px solid #e8e8e8;
+    vertical-align: top;
+}
+
+.tabela thead th:last-child {
+    border-right: none;
+}
+
+.tabela img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+    margin: 10px auto;
+}
+
+.tabela h3 {
+    color: #000000;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.tabela p {
+    color: #a89f9f;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.tabela tbody td {
+    padding: 14px 16px;
+    text-align: center;
+    font-size: 14px;
+    color: #333333;
+    border-right: 1px solid #e8e8e8;
+}
+
+.tabela tbody td:last-child {
+    border-right: none;
+}
+
+.linhaCinza {
+    background-color: #f6f6f6;
+}
+
+.linhaBranca {
+    background-color: #ffffff;
+}
+
+/* =====================
+   SEÇÃO SEGUNDO ANÚNCIO
+   ===================== */
+.secaoSegundoAnuncio {
+    background-color: #2f86d6;
+}
+
+.containerSegundoAnuncio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0;
+    gap: 32px;
+}
+
+.containerSegundoAnuncio div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 32px;
+}
+
+.containerSegundoAnuncio h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    max-width: 520px;
+    line-height: 1.45;
+}
+
+.containerSegundoAnuncio a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #233032 !important;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 5px;
+    padding: 18px 28px;
+    text-decoration: none;
+    color: #ffffff;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.containerSegundoAnuncio a img {
+    width: 20px;
+}
+
+/* =====================
+   SEÇÃO RODAPÉ
+   ===================== */
+.secaoRodape {
+    padding: 60px 0 40px;
+    background-color: #ffffff;
+}
+
+.secaoRodape > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.logoRodape {
+    width: 70px;
+    margin-bottom: 4px;
+}
+
+.secaoRodape h4 {
+    color: #000000;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.secaoRodape p,
+.secaoRodape a {
+    font-size: 14px;
+    color: #333333;
+    text-decoration: none;
+    line-height: 1.8;
+}
+
+.secaoRodape a:hover {
+    color: #2f86d6;
+    text-decoration: underline;
+}
+
+.containerDev {
+    margin-top: 24px;
+    font-size: 14px;
+    color: #555;
+}
+
+.containerDev span {
+    color: #2f86d6;
+    font-weight: 600;
+}
